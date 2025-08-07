@@ -1,0 +1,1 @@
+This file is a placeholder to ensure src/shared directory exists before dependencies are installed. It can be removed later.
